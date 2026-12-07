@@ -1,45 +1,68 @@
-# Yash Sonawane
-
-**Cloud · DevOps · SRE · Platform & Infrastructure Engineering Intern**
-
-I am an engineering student focused on reproducible cloud infrastructure, containerized workloads, CI/CD automation, and observability tooling. Through hands-on infrastructure and systems projects, I explore how services are provisioned, deployed, monitored, secured, and maintained.
-
-> **Availability:** Open to Cloud, DevOps, SRE, Platform, and Infrastructure Engineering internships.
-
-[<kbd>GitHub Repositories</kbd>](https://github.com/yashsonawane25?tab=repositories) · [<kbd>LinkedIn</kbd>](https://www.linkedin.com/in/yash-sonwane01) · [<kbd>DEV Community</kbd>](https://dev.to/yash_sonawane25) · [<kbd>Portfolio</kbd>](https://yashportfolio-five-sepia.vercel.app) · [<kbd>Email</kbd>](mailto:yashsonawane235@gmail.com)
-
+<!-- Profile README: yashsonawane25/yashsonawane25 -->
+<div align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Yash Sonawane — Cloud, DevOps and infrastructure engineering. An animated conceptual pipeline connects Git, CI, infrastructure, deployment and observability." />
+<h3>Building reproducible infrastructure and reliable delivery workflows.</h3>
+  <p>Cloud · DevOps · SRE · Platform &amp; Infrastructure Engineering</p>
+  <p><strong>Open to immediate, full-time 6-month internship opportunities</strong></p>
+  <p>
+    <a href="https://yashportfolio-five-sepia.vercel.app"><kbd>Portfolio</kbd></a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/yash-sonwane01"><kbd>LinkedIn</kbd></a> &nbsp;·&nbsp;
+    <a href="https://dev.to/yash_sonawane25"><kbd>DEV Community</kbd></a> &nbsp;·&nbsp;
+    <a href="https://github.com/yashsonawane25?tab=repositories"><kbd>Repositories</kbd></a> &nbsp;·&nbsp;
+    <a href="mailto:yashsonawane235@gmail.com"><kbd>Email</kbd></a>
+  </p>
+</div>
 ---
-
-## Selected Engineering Projects
-
-| Project | Scope & Status | Architecture Highlights | Stack |
-| --- | --- | --- | --- |
-| [**VoteOps**](https://github.com/yashsonawane25/VoteOps-Cloud-Native-GitOps-Deployment-Platform) | `Deployment Lab` · Upstream app adaptation | Kubernetes (`Kind`) and Argo CD GitOps deployment lab for Docker's upstream 5-service voting app with `kube-prometheus-stack` observability | Kubernetes, Argo CD, AWS EC2, Docker, Prometheus, Grafana |
-| [**AVENLEAF**](https://github.com/yashsonawane25/Avenleaf) | `Local Build` · Production services deferred | Digital publishing and watermarked PDF reader built with Next.js 16, Supabase Auth, PostgreSQL RLS, private storage, and GitHub Actions quality gates | Next.js, TypeScript, Supabase, PostgreSQL, GitHub Actions |
-| [**ErrGuard**](https://github.com/yashsonawane25/ErrGuard-AI-Powered-DevOps-Troubleshooting-CLI) | `Prototype CLI` · Local tool | Lightweight Python 3 CLI wrapper intercepting failed terminal commands and invoking GitHub Copilot CLI for structured troubleshooting guidance | Python, GitHub Copilot CLI, Linux |
-| [**PulseFlow**](https://github.com/yashsonawane25/daily-pipeline) | `Automation Lab` · Workflow alignment pending | Python data-aggregation script and scheduled GitHub Actions pipeline definition generating daily Markdown and JSON engineering reports | Python, GitHub Actions, REST APIs |
-| [**FleetDeploy**](https://github.com/yashsonawane25/ansible-flask-deployment) | `Design Skeleton` · Work in progress | Planned role-based Ansible, Nginx, and `systemd` architecture for multi-node Flask deployment on AWS EC2 *(playbook and role tasks not yet implemented)* | Ansible, Linux, Flask, Nginx, AWS EC2 |
-
+01 / About me
+I'm Yash, an engineering student interested in what happens between a Git commit and a reliable running service. I build hands-on labs around cloud infrastructure, container orchestration, delivery automation, and observability.
+I enjoy tracing failures across application, network, and infrastructure layers, and turning manual setup into repeatable, documented workflows. My current goal is to contribute to an engineering team where I can apply these skills and learn how real production systems are operated.
+Current focus: Kubernetes · Terraform · GitOps · Linux troubleshooting · Cloud reliability
+02 / Selected engineering projects
+Project	Engineering focus	Implementation status
+VoteOps <br> Kubernetes · Argo CD · Prometheus · Grafana	GitOps deployment and observability lab adapting Docker's upstream five-service voting application.	Deployment lab
+ErrGuard <br> Python · Linux · GitHub Copilot CLI	CLI prototype that intercepts failed commands and invokes GitHub Copilot CLI for structured troubleshooting guidance.	Local prototype
+AVENLEAF <br> Next.js · Supabase · PostgreSQL · GitHub Actions	Digital publishing application exploring authentication, row-level security, private storage, watermarking, and automated quality checks.	Local build; production services deferred
+PulseFlow <br> Python · REST APIs · GitHub Actions	Data aggregation and scheduled reporting pipeline generating Markdown and JSON engineering reports.	Automation lab; workflow alignment pending
+FleetDeploy <br> Ansible · AWS EC2 · Nginx · systemd	Planned role-based architecture for repeatable multi-node Flask deployments.	Design skeleton; playbooks and roles pending
+Start with VoteOps for Kubernetes and GitOps, ErrGuard for troubleshooting automation, and AVENLEAF for application delivery and security-related engineering.
+03 / Technical toolkit
+Engineering layer	Tools and concepts
+Cloud & Infrastructure as Code	AWS EC2, VPC, ALB, RDS, CloudWatch · Terraform · Ansible (learning)
+Containers & Orchestration	Docker · Docker Compose · Kubernetes (kind, kubeadm) · Helm · Argo CD
+CI/CD & Automation	Git · GitHub Actions · Jenkins · Python · Bash
+Observability & Reliability	Prometheus · Grafana · Loki · Alertmanager
+Systems & Networking	Linux · TCP/IP · DNS · HTTP · SSH · routing · load balancing
+Security & Delivery	IAM fundamentals · secrets management · access control · PostgreSQL RLS · CI quality gates
+Application & Data	Python · TypeScript · FastAPI · Next.js · PostgreSQL · SQL · Redis · Go (learning)
+04 / Engineering mindset
+Before deployment	During deployment	After deployment
+Version infrastructure and configuration.	Prefer automated, repeatable delivery.	Inspect health, logs, and metrics.
+Make dependencies and assumptions explicit.	Validate changes and plan for rollback.	Troubleshoot systematically and document findings.
+Consider access boundaries and secrets.	Keep environments consistent.	Convert recurring manual work into automation.
+05 / Technical writing & continuous learning
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>CKA Mastery Blueprint</strong><br/><br/>
+      A self-authored five-volume Kubernetes study system with companion kind and kubeadm labs. Covers Kubernetes administration concepts and hands-on exam preparation.<br/><br/>
+      <a href="https://github.com/yashsonawane25/THE-CKA-MASTERY-BLUEPRINT">Explore study materials ↗</a><br/>
+      <sub>CKA exam preparation in progress; not a certification claim.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>DEV Community</strong><br/><br/>
+      Technical articles on Kubernetes, Linux, Git, CI/CD, Docker, and cloud infrastructure. I use writing to reinforce concepts and make troubleshooting workflows easier to understand.<br/><br/>
+      <a href="https://dev.to/yash_sonawane25">Read my articles ↗</a>
+    </td>
+  </tr>
+</table>
+06 / Let's connect
+I'm looking for a Cloud, DevOps, SRE, Platform Engineering, or Infrastructure Engineering internship where I can contribute to automation, infrastructure tooling, and service reliability while learning from experienced engineers.
+<div align="center">
+  <a href="https://yashportfolio-five-sepia.vercel.app"><kbd>View portfolio</kbd></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/yash-sonwane01"><kbd>Connect on LinkedIn</kbd></a> &nbsp;·&nbsp;
+  <a href="mailto:yashsonawane235@gmail.com"><kbd>Get in touch</kbd></a>
+  <br/><br/>
+  <sub>Build reproducibly. Deploy deliberately. Observe continuously.</sub>
+</div>
 ---
-
-## Technical Toolkit
-
-| Domain | Tools & Technologies |
-| --- | --- |
-| **Cloud & IaC** | AWS (`EC2`, `VPC`, `ALB`, `RDS`, `CloudWatch`), Terraform (`HCL`), Ansible *(learning lab)* |
-| **Containers & GitOps** | Docker, Docker Compose, Kubernetes (`Kind`, `kubeadm`), Helm, Argo CD |
-| **CI/CD & Automation** | Git, GitHub Actions, Jenkins, Python, Bash |
-| **Observability & Reliability** | Prometheus, Grafana, Loki, Alertmanager |
-| **Systems & Networking** | Linux, TCP/IP, DNS, HTTP/WebSockets, VPC routing, load balancing |
-| **Languages & Data** | Python, TypeScript, Go *(learning/backend)*, SQL, PostgreSQL, Redis, FastAPI, Next.js |
-
----
-
-## Technical Writing & Study Artifacts
-
-- [**THE-CKA-MASTERY-BLUEPRINT**](https://github.com/yashsonawane25/THE-CKA-MASTERY-BLUEPRINT) — Self-authored 5-volume Certified Kubernetes Administrator (CKA) study system with `Kind` and `kubeadm` companion labs *(exam preparation in progress)*.
-- [**DEV Community (@yash_sonawane25)**](https://dev.to/yash_sonawane25) — Technical articles covering Kubernetes, Linux, Git, CI/CD workflows, and cloud infrastructure concepts.
-
----
-
-<sub>**Scope Note:** Repositories listed here are learning and engineering implementations. Production deployments, third-party certifications, and measured performance metrics are not implied unless documented with reproducible evidence in the corresponding repository.</sub>
+<sub>Project scope: repositories represent learning labs, prototypes, and engineering implementations at the stages shown above. Production deployments, certifications, and measured performance are not implied unless documented with reproducible evidence.</sub>
