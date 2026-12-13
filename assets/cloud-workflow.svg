@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 216" width="1100" height="216" role="img" aria-labelledby="title">
+<title id="title">Yash Sonawane — Cloud and DevOps. Delivery workflow from build to deploy to observe.</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#081527"/><stop offset="1" stop-color="#103565"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#84caff" opacity=".24"/></pattern>
+</defs>
+<rect width="1100" height="216" rx="18" fill="url(#bg)"/>
+<rect x="560" width="540" height="216" rx="18" fill="url(#dots)"/>
+<g font-family="Verdana, sans-serif">
+<text x="46" y="108" font-weight="bold" font-size="54" fill="#f5faff">Yash Sonawane</text>
+<text x="49" y="156" font-size="25" letter-spacing="4" fill="#77deff">CLOUD &amp; DEVOPS</text>
+<g fill="#102849" stroke="#74d9ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M695 91h98m-10-8 10 8-10 8m80-8h98m-10-8 10 8-10 8" fill="none"/>
+<rect x="615" y="51" width="80" height="80" rx="18"/>
+<rect x="783" y="51" width="80" height="80" rx="18"/>
+<rect x="951" y="51" width="80" height="80" rx="18"/>
+<path fill="none" d="M633 79l22-12 22 12v24l-22 12-22-12z M633 79l22 12 22-12m-22 12v24 M823 104V68m-14 14 14-14 14 14m-35 16v14h42V98"/>
+<path stroke="#69efc2" fill="none" d="M964 93h12l8-18 12 34 8-16h14"/>
+</g>
+<g text-anchor="middle" font-size="19" fill="#dceeff">
+<text x="655" y="168">Build</text><text x="823" y="168">Deploy</text><text x="991" y="168">Observe</text>
+</g></g></svg>
