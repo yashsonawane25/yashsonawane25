@@ -1,6 +1,6 @@
-![Yash Sonawane • Cloud and DevOps • Build, deploy, observe](assets/cloud-workflow.svg)
+![Yash Sonawane • Cloud and DevOps • From electrical signals to cloud systems](assets/cloud-workflow.svg)
 
-I'm an electrical engineering student in Pune. I build cloud infrastructure with Terraform, run applications on Kubernetes and write about what I learn while troubleshooting them.
+I study electrical engineering in Pune. Whether I’m tracing a signal through a circuit or a request through Kubernetes, I like figuring out where things break and why.
 
 **Open to a six-month Cloud or DevOps internship.**
 
@@ -10,7 +10,11 @@ I'm an electrical engineering student in Pune. I build cloud infrastructure with
 
 ### [VoteOps](https://github.com/yashsonawane25/VoteOps-Cloud-Native-GitOps-Deployment-Platform) · Kubernetes and monitoring
 
-How does a vote get from a browser to a results dashboard? I used Docker’s five-service voting app to explore service discovery and monitoring on a local Kubernetes cluster. The lab includes manifests, cluster setup scripts and monitoring screenshots.
+**What happens after you cast a vote?**
+
+[![A vote flows from the voting app to Redis, through a worker to PostgreSQL, then to the results dashboard.](assets/vote-flow.svg)](https://github.com/yashsonawane25/VoteOps-Cloud-Native-GitOps-Deployment-Platform)
+
+I used Docker’s example voting app on a local Kubernetes cluster to explore how these five services communicate. The lab includes setup scripts, manifests and monitoring screenshots.
 
 `Kubernetes` `kind` `Helm` `Prometheus` `Grafana`
 
