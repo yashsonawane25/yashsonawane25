@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="158" height="46" viewBox="0 0 158 46">
+<svg xmlns="http://www.w3.org/2000/svg" width="149" height="48" viewBox="0 0 149 48" fill="#161515" font-family="Arial, Helvetica, sans-serif" font-weight="bold">
 <title>Email</title>
-<style>@keyframes point{0%,70%,100%{transform:translate(0,0)}84%{transform:translate(3px,-3px)}}@media (prefers-reduced-motion:no-preference){.arrow{animation:point 4.6s ease-in-out 0.75s infinite}}</style>
-<rect x="1" y="1" width="156" height="44" rx="12" fill="#0d2036" stroke="#96caff" stroke-width="1.5"/>
-<g fill="none" stroke="#96caff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<path transform="translate(13 12) scale(.9)" d="M2 5h20v15H2zM2 6l10 8L22 6"/>
-<path class="arrow" d="M129 29l12-12m-11 0h11v11"/></g>
-<text x="44" y="29" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="16" fill="#f4faff">Email</text></svg>
+<style>@keyframes tap{0%,80%,92%,100%{transform:translate(0,0)}85%,87%{transform:translate(3px,3px)}}@media (prefers-reduced-motion:no-preference){.press{animation:tap 7s steps(3) 1.29s infinite}}</style>
+<rect x="6" y="6" width="142" height="41" fill="#161515" stroke="#161515" stroke-width="0" rx="0"/><g class="press"><rect x="2" y="2" width="140" height="39" fill="#ffdc38" stroke="#161515" stroke-width="3" rx="0"/><text x="58" y="27" font-size="16" text-anchor="middle">EMAIL</text><path d="M113 29l16-16m-15 0h15v15" fill="none" stroke="#161515" stroke-width="3" stroke-linejoin="round"/></g>
+</svg>

@@ -1,57 +1,41 @@
-![Yash Sonawane • Cloud and DevOps • From electrical signals to cloud systems](assets/cloud-workflow.svg)
-
-## I build cloud systems and trace what happens when they fail.
-
-I’m Yash, an electrical engineering student in Pune. In the lab, I follow a signal through a circuit. In Kubernetes, I follow a request through services, logs and metrics. That’s how I got into DevOps.
-
-**Open to a six-month Cloud or DevOps internship** · Remote or on-site in India
+![Yash Sonawane • Cloud and DevOps • Pune, India](assets/cloud-workflow.svg)
 
 [![LinkedIn](assets/links/linkedin.svg)](https://www.linkedin.com/in/yash-sonawane01) [![Portfolio](assets/links/portfolio.svg)](https://yashportfolio-five-sepia.vercel.app) [![Articles](assets/links/articles.svg)](https://dev.to/yash_sonawane25) [![Email](assets/links/email.svg)](mailto:yashsonawane235@gmail.com)
 
-## Featured work
+I study electrical engineering in Pune. Lately I’ve been working on PostmortemAI, a tool that brings Kubernetes logs and metrics into the same incident report. I also write about Linux and cloud infrastructure on DEV Community.
+
+**Looking for a six-month Cloud or DevOps internship** · Remote or on-site in India
+
+## Selected projects
 
 [![PostmortemAI](assets/links/postmortemai.svg)](https://github.com/yashsonawane25/PostmortemAI-AI-Powered-Site-Reliability-Platform)
 
-### An alert fired. What changed?
+When an alert fires, I want the logs and metrics for that incident in one place. I built a FastAPI service that receives an Alertmanager webhook, pulls data from Loki and Prometheus, and asks Claude to draft a report. An engineer still needs to check the suggested causes.
 
-I built a FastAPI service that takes an Alertmanager webhook, gathers Prometheus metrics and Loki logs, and sends that context to Claude. The result is a draft incident report with possible causes for an engineer to check.
-
-I also wrote the Helm chart for the cluster agent. The prototype uses simulated agent logs in the demo.
-
----
+I wrote the Helm chart for the cluster agent. The demo uses simulated agent logs.
 
 [![VoteOps](assets/links/voteops.svg)](https://github.com/yashsonawane25/VoteOps-Cloud-Native-GitOps-Deployment-Platform)
 
-### What happens after you cast a vote?
+![A vote moves from the voting app through Redis, a worker and PostgreSQL to the results dashboard.](assets/vote-flow.svg)
 
-![Vote to Redis to Worker to PostgreSQL to Result](assets/vote-flow.svg)
-
-I deployed Docker’s five-service voting app on a kind cluster running on AWS EC2. I configured Argo CD to bring the cluster back in sync with Git and installed Prometheus and Grafana with Helm to track pod health, CPU and memory.
-
----
+I ran Docker’s voting app on a kind cluster on AWS EC2. I set up Argo CD to sync the five services with Git and used Helm to install Prometheus and Grafana so I could track CPU, memory and pod health.
 
 [![InfraScale](assets/links/infrascale.svg)](https://github.com/yashsonawane25/InfraScale-Highly-Available-AWS-Infrastructure-with-Terraform)
 
-### One application, two availability zones
-
-I wrote Terraform modules for a three-tier AWS application. A public load balancer routes traffic to the frontend, an internal one serves the API, and RDS runs PostgreSQL. I configured CPU-based scaling and CloudWatch alarms, then packaged the Node.js and Go services in distroless images.
-
----
+I wrote Terraform modules for a three-tier AWS app across two availability zones. The frontend sits behind a public load balancer. The Go API uses an internal one, and PostgreSQL runs on RDS. I added CPU-based scaling and CloudWatch alarms.
 
 [![Wanderlust](assets/links/wanderlust.svg)](https://github.com/yashsonawane25/Wanderlust-End-to-End-DevSecOps-GitOps-Pipeline)
 
-### From a Jenkins build to Amazon EKS
+I ran the open-source Wanderlust pipeline from Jenkins through to Amazon EKS, following each build through dependency checks, SonarQube and Argo CD. My changes were in Terraform, where I updated the EC2 machine image and SSH key path.
 
-I ran the open-source Wanderlust pipeline to see how dependency checks, SonarQube quality gates and Docker builds fit into an Argo CD deployment. I adapted the EC2 configuration in Terraform. The application, pipeline and Kubernetes manifests come from the upstream project.
-
-## Tools and study projects
+## Side projects
 
 [![CloudTalk](assets/links/cloudtalk.svg)](https://github.com/yashsonawane25/CloudTalk-Kubernetes-Based-Real-Time-Messaging-Platform) [![ErrGuard](assets/links/errguard.svg)](https://github.com/yashsonawane25/ErrGuard-AI-Powered-DevOps-Troubleshooting-CLI) [![CKA Labs](assets/links/cka-labs.svg)](https://github.com/yashsonawane25/THE-CKA-MASTERY-BLUEPRINT)
 
-**CloudTalk** compares Docker Compose and Kubernetes for a real-time chat app. **ErrGuard** is a Python CLI prototype that turns command errors into troubleshooting prompts. **CKA Labs** collects my Kubernetes administration exercises.
+**CloudTalk** runs the same chat app on Docker Compose and Kubernetes. **ErrGuard** turns failed shell commands into troubleshooting prompts. **CKA Labs** is where I keep my Kubernetes practice exercises.
 
-## Field notes
+## Writing
 
-I’ve published **60+ technical articles** on DEV Community about Linux, containers, AWS and deployment pipelines.
+I’ve published **60+ articles** on DEV Community about Linux, Docker, Kubernetes, AWS and CI/CD.
 
 [![Articles](assets/links/articles.svg)](https://dev.to/yash_sonawane25) [![Email](assets/links/email.svg)](mailto:yashsonawane235@gmail.com)
