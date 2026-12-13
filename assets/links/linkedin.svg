@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="149" height="48" viewBox="0 0 149 48" fill="#161515" font-family="Arial, Helvetica, sans-serif" font-weight="bold">
-<title>LinkedIn</title>
-<style>@keyframes tap{0%,80%,92%,100%{transform:translate(0,0)}85%,87%{transform:translate(3px,3px)}}@media (prefers-reduced-motion:no-preference){.press{animation:tap 7s steps(3) 0.00s infinite}}</style>
-<rect x="6" y="6" width="142" height="41" fill="#161515" stroke="#161515" stroke-width="0" rx="0"/><g class="press"><rect x="2" y="2" width="140" height="39" fill="#9ebaff" stroke="#161515" stroke-width="3" rx="0"/><text x="58" y="27" font-size="16" text-anchor="middle">LINKEDIN</text><path d="M113 29l16-16m-15 0h15v15" fill="none" stroke="#161515" stroke-width="3" stroke-linejoin="round"/></g>
-</svg>
