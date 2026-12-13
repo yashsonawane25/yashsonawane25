@@ -1,41 +1,36 @@
-![Yash Sonawane • Cloud and DevOps • Pune, India](assets/cloud-workflow.svg)
+<div align="center">
 
-[![LinkedIn](assets/links/linkedin.svg)](https://www.linkedin.com/in/yash-sonawane01) [![Portfolio](assets/links/portfolio.svg)](https://yashportfolio-five-sepia.vercel.app) [![Articles](assets/links/articles.svg)](https://dev.to/yash_sonawane25) [![Email](assets/links/email.svg)](mailto:yashsonawane235@gmail.com)
+<img src="assets/hero.svg" width="100%" alt="Yash Sonawane, Cloud and DevOps, Pune. Open to internships.">
 
-I study electrical engineering in Pune. Lately I’ve been working on PostmortemAI, a tool that brings Kubernetes logs and metrics into the same incident report. I also write about Linux and cloud infrastructure on DEV Community.
+<a href="https://yashportfolio-five-sepia.vercel.app"><img src="assets/btn-portfolio.svg" width="138" alt="Portfolio"></a>
+<a href="https://yashsonawane.42web.io"><img src="assets/btn-website.svg" width="138" alt="Website"></a>
+<a href="https://www.linkedin.com/in/yash-sonawane01"><img src="assets/btn-linkedin.svg" width="138" alt="LinkedIn"></a>
+<a href="https://dev.to/yash_sonawane25"><img src="assets/btn-devto.svg" width="138" alt="DEV Community"></a>
+<a href="mailto:yashsonawane235@gmail.com"><img src="assets/btn-email.svg" width="138" alt="Email"></a>
+<a href="https://github.com/yashsonawane25?tab=repositories"><img src="assets/btn-repos.svg" width="138" alt="All repositories"></a>
 
-**Looking for a six-month Cloud or DevOps internship** · Remote or on-site in India
+<img src="assets/whoami.svg" width="100%" alt="Electrical engineering student in Pune focused on AWS, Kubernetes, Terraform and CI/CD. Seeking a 6-month Cloud or DevOps internship, remote or on-site in India.">
 
-## Selected projects
+<img src="assets/sec-projects.svg" width="100%" alt="Best projects">
 
-[![PostmortemAI](assets/links/postmortemai.svg)](https://github.com/yashsonawane25/PostmortemAI-AI-Powered-Site-Reliability-Platform)
+<a href="https://github.com/yashsonawane25/PostmortemAI-AI-Powered-Site-Reliability-Platform"><img src="assets/p-postmortemai.svg" width="100%" alt="PostmortemAI: AI-assisted Kubernetes incident reports"></a>
 
-When an alert fires, I want the logs and metrics for that incident in one place. I built a FastAPI service that receives an Alertmanager webhook, pulls data from Loki and Prometheus, and asks Claude to draft a report. An engineer still needs to check the suggested causes.
+<a href="https://github.com/yashsonawane25/VoteOps-Cloud-Native-GitOps-Deployment-Platform"><img src="assets/p-voteops.svg" width="100%" alt="VoteOps: GitOps and monitoring on Kubernetes"></a>
 
-I wrote the Helm chart for the cluster agent. The demo uses simulated agent logs.
+<a href="https://github.com/yashsonawane25/InfraScale-Highly-Available-AWS-Infrastructure-with-Terraform"><img src="assets/p-infrascale.svg" width="100%" alt="InfraScale: three-tier AWS with Terraform"></a>
 
-[![VoteOps](assets/links/voteops.svg)](https://github.com/yashsonawane25/VoteOps-Cloud-Native-GitOps-Deployment-Platform)
+<a href="https://github.com/yashsonawane25/Wanderlust-End-to-End-DevSecOps-GitOps-Pipeline"><img src="assets/p-wanderlust.svg" width="100%" alt="Wanderlust: DevSecOps and GitOps pipeline"></a>
 
-![A vote moves from the voting app through Redis, a worker and PostgreSQL to the results dashboard.](assets/vote-flow.svg)
+<img src="assets/sec-side.svg" width="100%" alt="Side quests">
 
-I ran Docker’s voting app on a kind cluster on AWS EC2. I set up Argo CD to sync the five services with Git and used Helm to install Prometheus and Grafana so I could track CPU, memory and pod health.
+<a href="https://github.com/yashsonawane25/CloudTalk-Kubernetes-Based-Real-Time-Messaging-Platform"><img src="assets/p-cloudtalk.svg" width="32%" alt="CloudTalk"></a>
+<a href="https://github.com/yashsonawane25/ErrGuard-AI-Powered-DevOps-Troubleshooting-CLI"><img src="assets/p-errguard.svg" width="32%" alt="ErrGuard"></a>
+<a href="https://github.com/yashsonawane25/THE-CKA-MASTERY-BLUEPRINT"><img src="assets/p-cka.svg" width="32%" alt="CKA Labs"></a>
 
-[![InfraScale](assets/links/infrascale.svg)](https://github.com/yashsonawane25/InfraScale-Highly-Available-AWS-Infrastructure-with-Terraform)
+<img src="assets/sec-stack.svg" width="100%" alt="Toolbox">
 
-I wrote Terraform modules for a three-tier AWS app across two availability zones. The frontend sits behind a public load balancer. The Go API uses an internal one, and PostgreSQL runs on RDS. I added CPU-based scaling and CloudWatch alarms.
+<img src="assets/toolbox.svg" width="100%" alt="AWS, Docker, Kubernetes, Helm, Terraform, Jenkins, Argo CD, Prometheus, Grafana, Loki, Python, FastAPI, Bash, Linux">
 
-[![Wanderlust](assets/links/wanderlust.svg)](https://github.com/yashsonawane25/Wanderlust-End-to-End-DevSecOps-GitOps-Pipeline)
+<a href="mailto:yashsonawane235@gmail.com"><img src="assets/footer.svg" width="100%" alt="Hiring a Cloud or DevOps intern? Email me."></a>
 
-I ran the open-source Wanderlust pipeline from Jenkins through to Amazon EKS, following each build through dependency checks, SonarQube and Argo CD. My changes were in Terraform, where I updated the EC2 machine image and SSH key path.
-
-## Side projects
-
-[![CloudTalk](assets/links/cloudtalk.svg)](https://github.com/yashsonawane25/CloudTalk-Kubernetes-Based-Real-Time-Messaging-Platform) [![ErrGuard](assets/links/errguard.svg)](https://github.com/yashsonawane25/ErrGuard-AI-Powered-DevOps-Troubleshooting-CLI) [![CKA Labs](assets/links/cka-labs.svg)](https://github.com/yashsonawane25/THE-CKA-MASTERY-BLUEPRINT)
-
-**CloudTalk** runs the same chat app on Docker Compose and Kubernetes. **ErrGuard** turns failed shell commands into troubleshooting prompts. **CKA Labs** is where I keep my Kubernetes practice exercises.
-
-## Writing
-
-I’ve published **60+ articles** on DEV Community about Linux, Docker, Kubernetes, AWS and CI/CD.
-
-[![Articles](assets/links/articles.svg)](https://dev.to/yash_sonawane25) [![Email](assets/links/email.svg)](mailto:yashsonawane235@gmail.com)
+</div>
