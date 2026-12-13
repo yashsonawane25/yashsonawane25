@@ -1,22 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 216" width="1100" height="216" role="img" aria-labelledby="title">
-<title id="title">Yash Sonawane — Cloud and DevOps. Delivery workflow from build to deploy to observe.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 345" width="1000" height="345" font-family="Arial, Helvetica, sans-serif">
+<title>Yash Sonawane | Cloud and DevOps — from electrical signals to cloud systems</title>
+<style>@keyframes flow{to{stroke-dashoffset:-240}} @keyframes lift{50%{transform:translateY(-10px)}} @keyframes blink{50%{opacity:.25}} @media (prefers-reduced-motion:no-preference){.flow{animation:flow 3s linear infinite}.lift{animation:lift 4s ease-in-out infinite}.lamp{animation:blink 3s ease-in-out infinite}}</style>
 <defs>
-<linearGradient id="bg"><stop stop-color="#081527"/><stop offset="1" stop-color="#103565"/></linearGradient>
-<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#84caff" opacity=".24"/></pattern>
+<radialGradient id="sky" cx="78%" cy="43%" r="74%"><stop stop-color="#193e60"/><stop offset=".55" stop-color="#0b1d33"/><stop offset="1" stop-color="#071421"/></radialGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 30V0H30" fill="none" stroke="#8ceaff" opacity=".11"/></pattern>
 </defs>
-<rect width="1100" height="216" rx="18" fill="url(#bg)"/>
-<rect x="560" width="540" height="216" rx="18" fill="url(#dots)"/>
-<g font-family="Verdana, sans-serif">
-<text x="46" y="108" font-weight="bold" font-size="54" fill="#f5faff">Yash Sonawane</text>
-<text x="49" y="156" font-size="25" letter-spacing="4" fill="#77deff">CLOUD &amp; DEVOPS</text>
-<g fill="#102849" stroke="#74d9ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M695 91h98m-10-8 10 8-10 8m80-8h98m-10-8 10 8-10 8" fill="none"/>
-<rect x="615" y="51" width="80" height="80" rx="18"/>
-<rect x="783" y="51" width="80" height="80" rx="18"/>
-<rect x="951" y="51" width="80" height="80" rx="18"/>
-<path fill="none" d="M633 79l22-12 22 12v24l-22 12-22-12z M633 79l22 12 22-12m-22 12v24 M823 104V68m-14 14 14-14 14 14m-35 16v14h42V98"/>
-<path stroke="#69efc2" fill="none" d="M964 93h12l8-18 12 34 8-16h14"/>
-</g>
-<g text-anchor="middle" font-size="19" fill="#dceeff">
-<text x="655" y="168">Build</text><text x="823" y="168">Deploy</text><text x="991" y="168">Observe</text>
-</g></g></svg>
+<rect width="1000" height="345" rx="18" fill="url(#sky)"/><rect width="1000" height="345" rx="18" fill="url(#grid)"/>
+
+<g font-family="monospace" font-size="25" letter-spacing="2" fill="#74f8dc"><circle class="lamp" cx="53" cy="60" r="6" fill="#74f8dc"/><text x="73" y="67">CLOUD + DEVOPS</text></g>
+<text x="42" y="157" font-weight="700" font-size="67" letter-spacing="-2" fill="#f2f8ff">Yash Sonawane</text>
+<text x="47" y="204" font-size="28" fill="#bed5ee">Infrastructure · Automation · Reliability</text>
+<g fill="none" stroke="#6afbe0" stroke-linecap="round"><path d="M-10 277H46q24-68 48 0t48 0t48 0t48 0h40v-29h50v58h50v-58h50v29h110l56-30h130" opacity=".12" stroke-width="11"/><path d="M-10 277H46q24-68 48 0t48 0t48 0t48 0h40v-29h50v58h50v-58h50v29h110l56-30h130" opacity=".6" stroke-width="2"/><path class="flow" d="M-10 277H46q24-68 48 0t48 0t48 0t48 0h40v-29h50v58h50v-58h50v29h110l56-30h130" stroke-dasharray="26 214" stroke-width="4" /></g><g fill="none" stroke="#85afff" stroke-linecap="round"><path d="M810 210l90 48h120M816 137l88-45h120" opacity=".12" stroke-width="11"/><path d="M810 210l90 48h120M816 137l88-45h120" opacity=".6" stroke-width="2"/><path class="flow" d="M810 210l90 48h120M816 137l88-45h120" stroke-dasharray="26 214" stroke-width="4" /></g><g transform="translate(780 211)"><g  >
+<path d="M-108 0v23L0 78l108-55V0" fill="#0a182d" stroke="#829cff" stroke-width="2"/>
+<path d="M0 55v23l108-55V0" fill="#829cff" opacity=".17"/>
+<path d="M-108 0L0-55 108 0 0 55Z" fill="#102e4a" stroke="#829cff" stroke-width="2.5"/>
+<path d="M-83 0L0-42 83 0 0 42Z" fill="#829cff" opacity=".14"/>
+<path d="M-92 19l35 18m6 3 12 6" stroke="#829cff" stroke-width="4"/>
+<g fill="#829cff" class="lamp"><circle cx="91" cy="20" r="4"/><circle cx="78" cy="27" r="3"/></g>
+</g></g>
+<g transform="translate(780 151)"><g  >
+<path d="M-108 0v23L0 78l108-55V0" fill="#0a182d" stroke="#53caff" stroke-width="2"/>
+<path d="M0 55v23l108-55V0" fill="#53caff" opacity=".17"/>
+<path d="M-108 0L0-55 108 0 0 55Z" fill="#102e4a" stroke="#53caff" stroke-width="2.5"/>
+<path d="M-83 0L0-42 83 0 0 42Z" fill="#53caff" opacity=".14"/>
+<path d="M-92 19l35 18m6 3 12 6" stroke="#53caff" stroke-width="4"/>
+<g fill="#53caff" class="lamp"><circle cx="91" cy="20" r="4"/><circle cx="78" cy="27" r="3"/></g>
+</g></g>
+<g transform="translate(780 91)"><g class="lift" >
+<path d="M-108 0v23L0 78l108-55V0" fill="#0a182d" stroke="#6afbe0" stroke-width="2"/>
+<path d="M0 55v23l108-55V0" fill="#6afbe0" opacity=".17"/>
+<path d="M-108 0L0-55 108 0 0 55Z" fill="#102e4a" stroke="#6afbe0" stroke-width="2.5"/>
+<path d="M-83 0L0-42 83 0 0 42Z" fill="#6afbe0" opacity=".14"/>
+<path d="M-92 19l35 18m6 3 12 6" stroke="#6afbe0" stroke-width="4"/>
+<g fill="#6afbe0" class="lamp"><circle cx="91" cy="20" r="4"/><circle cx="78" cy="27" r="3"/></g>
+<path d="M-36 0L0-19 36 0 0 19Z M-52 0L0-27 52 0 0 27Z" fill="none" stroke="#6afbe0" stroke-width="3"/><path d="M-20 0L0-10 20 0 0 10Z" fill="#bcfff6"/></g></g>
+</svg>
