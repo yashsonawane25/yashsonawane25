@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="46" viewBox="0 0 158 46">
+<title>LinkedIn</title>
+<style>@keyframes point{0%,70%,100%{transform:translate(0,0)}84%{transform:translate(3px,-3px)}}@media (prefers-reduced-motion:no-preference){.arrow{animation:point 4.6s ease-in-out 0s infinite}}</style>
+<rect x="1" y="1" width="156" height="44" rx="12" fill="#0d2036" stroke="#96caff" stroke-width="1.5"/>
+<g fill="none" stroke="#96caff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path transform="translate(13 12) scale(.9)" d="M3 9v12M3 3v1M9 21V9m0 5q0-5 6-5t5 6v6"/>
+<path class="arrow" d="M129 29l12-12m-11 0h11v11"/></g>
+<text x="44" y="29" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="16" fill="#f4faff">LinkedIn</text></svg>
