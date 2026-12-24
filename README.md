@@ -2,9 +2,9 @@
 
 <img src="assets/hero.svg" width="100%" alt="Yash Sonawane, Cloud and DevOps, Pune. Open to internships.">
 
-<a href="https://yashportfolio-five-sepia.vercel.app"><img src="assets/btn-portfolio.svg" width="138" alt="Portfolio"></a>
-<a href="https://yashsonawane.42web.io"><img src="assets/btn-website.svg" width="138" alt="Website"></a>
-<a href="https://www.linkedin.com/in/yash-sonawane01"><img src="assets/btn-linkedin.svg" width="138" alt="LinkedIn"></a>
+<a href="https://yashsonawane.42web.io"><img src="assets/btn-portfolio.svg" width="138" alt="Portfolio"></a>
+<a href="https://charming-fenglisu-5c644d.netlify.app/"><img src="assets/btn-website.svg" width="138" alt="Website"></a>
+<a href="https://www.linkedin.com/in/yash-sonwane01/"><img src="assets/btn-linkedin.svg" width="138" alt="LinkedIn"></a>
 <a href="https://dev.to/yash_sonawane25"><img src="assets/btn-devto.svg" width="138" alt="DEV Community"></a>
 <a href="mailto:yashsonawane235@gmail.com"><img src="assets/btn-email.svg" width="138" alt="Email"></a>
 <a href="https://github.com/yashsonawane25?tab=repositories"><img src="assets/btn-repos.svg" width="138" alt="All repositories"></a>
